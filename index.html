@@ -43,9 +43,9 @@
   .say{max-width:24em;font-size:clamp(19px,2.1vw,23px);line-height:1.55;letter-spacing:-.01em}
   .say p{margin-top:.2em}
   .say p+p{margin-top:1.05em}
-  .do{cursor:pointer;text-decoration:underline;text-decoration-thickness:.5px;text-underline-offset:6px;text-decoration-color:rgba(60,60,67,.45);border-radius:4px}
+  .do{cursor:pointer;border-radius:4px}
   .do:hover{background:rgba(60,60,67,.07)}
-  .do.on{text-decoration-color:var(--blue);text-decoration-thickness:1.5px;color:var(--blue)}
+  .do.on{color:var(--blue)}
   .do:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
   .peek{width:100%;max-width:340px}
   .peek .frame{border-radius:18px;border:.5px solid var(--line);overflow:hidden;height:300px}
@@ -94,8 +94,9 @@
     <h1>나만의 AI 건강 코치.</h1>
     <div class="say">
       <p>오늘 스쿼트의 무게, 먹을 단백질 양, 수면 시간까지 기록으로 정해 줍니다.</p>
+      <p>식단, 운동, 수면을 세 축으로 삼아 기록을 함께 분석하고, 다음에 할 일을 코칭합니다.</p>
       <p>코치는 앱 안에서 직접 일하는 AI 에이전트입니다. 말로 부탁하면 대신 해 줍니다.</p>
-      <p><span class="do on" data-img="meal-portion" role="button" tabindex="0">사진 한 장으로 끼니를 기록하고</span>, <span class="do" data-img="plan-proposal" role="button" tabindex="0">이번 주 운동 계획을 짜고</span>, <span class="do" data-img="pre-workout" role="button" tabindex="0">오늘 스쿼트 무게를 정하고</span>, <span class="do" data-img="chat-tile" role="button" tabindex="0">지난 기록을 찾아 그래프로 보여 줍니다</span>.</p>
+      <p><span class="do on" data-img="meal-portion" role="button" tabindex="0">사진 한 장으로 끼니를 기록하고</span>, <span class="do" data-img="plan-proposal" role="button" tabindex="0">이번 주 운동 계획을 짜고</span>, <span class="do" data-img="pre-workout" role="button" tabindex="0">오늘 스쿼트 무게를 정하고</span>, <span class="do" data-img="chat-tile" role="button" tabindex="0">지난 기록을 찾아 그래프로 보여 주고</span>, <span class="do" data-img="sleep-body" role="button" tabindex="0">잔 시간에 따라 다음 날 기록이 어땠는지 견주어 봅니다</span>.</p>
     </div>
   </div>
   <figure class="peek">
@@ -103,6 +104,7 @@
       <img class="on" data-k="meal-portion" src="img/meal-portion.webp" width="1108" height="1572" fetchpriority="high" alt="식사 사진 분석 결과와 양을 고치는 칩이 있는 앱 화면. 예시 기록.">
       <img data-k="plan-proposal" src="img/plan-proposal.webp" width="900" height="1366" loading="lazy" decoding="async" alt="코치가 짠 다음 주 운동 플랜 미리보기 카드가 있는 앱 화면. 예시 대화.">
       <img data-k="pre-workout" src="img/pre-workout.webp" width="900" height="1141" loading="lazy" decoding="async" alt="동작별 오늘 무게와 반복, 세트 카드가 있는 앱 화면. 예시 대화.">
+      <img data-k="sleep-body" src="img/more-sleep-body.webp" width="900" height="1341" loading="lazy" decoding="async" alt="잔 시간에 따라 다음 날 기록을 칸마다 평균과 날 수로 보여 주는 수면과 몸의 관계 카드. 예시 기록.">
       <img data-k="chat-tile" src="img/chat-tile.webp" width="900" height="908" loading="lazy" decoding="async" alt="코치가 그린 최근 4주 체중 그래프가 있는 앱 화면. 예시 기록.">
     </div>
   </figure>
