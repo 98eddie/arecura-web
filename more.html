@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>더 알아보기: Arecura</title>
+<meta name="description" content="Arecura가 하는 일: AI 코치, 운동, 식단, 코칭 프로젝트, 수면, 체성분, 데이터와 개인정보.">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://arecura.net/more.html">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="/favicon.ico?v=arecura-20261008">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=arecura-20261008">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=arecura-20261008">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  /* 「더 알아보기」(창업자 2026-12-08 견본 3판, 외장 agent_work/site_20261208/more.html 을 게시본으로 옮김, 2026-12-10).
+     아홉 구역, 카드와 격자 없음. 구분선과 여백, 구역마다 앱 화면 한두 장.
+     데이터와 개인정보 구역의 줄은 예전 첫 페이지의 요약과 「자세히 보기」를 글자 그대로 옮겼다(승인 문장).
+     AI 제공자 줄은 scripts/gen-legal-docs.py 가 이 파일에서 맞춰 본다(scripts/site-ai-provider-lines.json). */
+  :root{--ink:#000;--muted:#707075;--line:rgba(60,60,67,.2);--blue:#3A639C;
+    --font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--font);color:var(--ink);background:#fff;word-break:keep-all;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.6;padding:clamp(22px,4.6vw,60px)}
+  a{color:inherit;text-underline-offset:4px;text-decoration-thickness:.5px}
+  header img{height:19px;width:auto;display:block}
+  .page{display:grid;grid-template-columns:1fr;gap:40px;padding-top:clamp(40px,8vh,88px)}
+  h1{font-size:clamp(19px,2.1vw,23px);font-weight:700;letter-spacing:-.01em}
+  .toc{list-style:none;margin-top:16px;font-size:15px;columns:2;column-gap:24px;padding-left:0}
+  .toc li{padding:4px 0;break-inside:avoid}
+  .toc a{text-decoration:none;color:var(--muted)} .toc a:hover{color:var(--ink)}
+  article{max-width:38em}
+  section{padding:40px 0;border-top:.5px solid var(--line);scroll-margin-top:24px}
+  section:first-child{border-top:0;padding-top:0}
+  h2{font-size:22px;font-weight:700;letter-spacing:-.012em;line-height:1.3}
+  h3{font-size:17px;font-weight:600;margin-top:24px}
+  p{margin-top:10px} section>p,.txt>p{color:#1c1c1e}
+  ul,ol{margin-top:10px;padding-left:1.15em} li{margin-top:6px}
+  b,strong{font-weight:600}
+  li>b:first-child,li>strong:first-child{display:block}
+  /* 앱 화면. 좁은 화면은 첫 문단 바로 아래 글 흐름 안에, 넓은 화면은 글 오른쪽에 붙는다. */
+  .shots{margin-top:22px;display:flex;flex-direction:column;gap:22px}
+  figure{width:100%;max-width:300px}
+  /* 앱 캡처는 기기 모서리 없는 사각 원본이고, 둥근 모서리는 이 한 규칙으로만 준다(그림에 굽지 않는다). */
+  figure img{display:block;width:100%;height:auto;border:.5px solid var(--line);border-radius:18px}
+  figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
+  @media (min-width:960px){
+    .page{grid-template-columns:220px minmax(0,1fr);gap:72px}
+    aside{position:sticky;top:32px;align-self:start} .toc{columns:1}
+  }
+  @media (min-width:1240px){
+    article{max-width:calc(38em + 356px)}
+    section.with{display:grid;grid-template-columns:minmax(0,38em) 300px;grid-template-rows:auto auto auto 1fr;column-gap:56px}
+    section.with>h2{grid-column:1;grid-row:1}
+    section.with>p.lead{grid-column:1;grid-row:2}
+    section.with>.txt{grid-column:1;grid-row:3}
+    section.with>.shots{grid-column:2;grid-row:1 / span 4;margin-top:4px}
+    section:not(.with)>*{max-width:38em}
+  }
+  details{margin-top:16px} summary{cursor:pointer;font-weight:600}
+  details[open] summary{margin-bottom:4px}
+  footer{margin-top:56px;padding-top:20px;border-top:.5px solid var(--line);font-size:14px;display:flex;gap:8px 24px;flex-wrap:wrap}
+</style></head><body>
+<header><a href="./" aria-label="Arecura 처음으로"><img src="assets/logo.png" width="1296" height="248" alt="Arecura"></a></header>
+<div class="page">
+  <aside><h1>더 알아보기</h1><ul class="toc" aria-label="차례"><li><a href="#ai">AI 코치</a></li><li><a href="#workout">운동</a></li><li><a href="#meal">식단</a></li><li><a href="#projects">코칭 프로젝트와 약속</a></li><li><a href="#sleep">수면과 기상 알람</a></li><li><a href="#body">체성분과 기록 모아 보기</a></li><li><a href="#principles">Arecura가 지키는 것</a></li><li><a href="#privacy">데이터와 개인정보</a></li><li><a href="#status">지금 어디까지</a></li></ul></aside>
+  <article>
+<section id="ai" class="with"><h2>AI 코치</h2>
+<p class="lead">앱 안에서 일하는 AI 에이전트입니다. 기록을 찾아 답하고, 부탁한 일은 카드로 준비합니다. 기록이나 계획을 바꾸는 일은 카드를 눌러야 적용됩니다.</p>
+<div class="shots">
+  <figure><img src="img/more-ai-coach-b.webp" width="900" height="1473" alt="AI 코치 캐릭터 아래 대화. 헬스는 목요일과 토요일, 실내 러닝은 수요일과 금요일, 시작은 오후 8:30으로 잡고 싶다는 말에 코치가 다음 주 플랜 미리보기 카드를 낸 화면. 예시 대화." loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>끼니, 운동, 체중, 체성분, 수면, 러닝 기록을 찾아 답하고, 필요하면 추세선이나 부위별 세트 막대를 답 아래에 그립니다.</li>
+  <li>식단 사진을 보내면 끼니로 기록하고, 「다음 주 운동 짜 줘」라고 하면 헬스와 러닝을 한 카드로 짭니다.</li>
+  <li>「체성분 검사지는 어디서 찍어요?」처럼 물으면 「보여 주세요」 카드를 냅니다. 누르면 그 화면으로 데려가 들어가는 버튼까지 눌러 주고, 저장이나 삭제 같은 마지막 버튼은 직접 누릅니다.</li>
+  <li>진행 중인 프로젝트가 있으면 하루 한 번 내 기록에서 보인 흐름을 먼저 꺼내고, 오늘 해 볼 것 하나를 묻습니다.</li>
+  <li>근거가 필요한 질문은 웹에서 찾아 출처(기관 이름)와 함께 답합니다(Plus 기능). 사진은 한 번에 5장까지, PDF도 붙일 수 있습니다.</li>
+  <li>부탁할 수 있는 일은 내 정보의 「Arecura로 할 수 있는 일」에 모여 있습니다.</li>
+</ul></div>
+</section>
+<section id="workout" class="with"><h2>운동</h2>
+<p class="lead">오늘 할 동작과 무게를 지난 기록으로 정하고, 세트와 휴식을 기록합니다.</p>
+<div class="shots">
+  <figure><img src="img/more-pre-workout.webp" width="900" height="1207" alt="운동 전 AI 코치가 동작마다 지난 기록과 오늘 무게, 반복, 세트를 낸 카드" loading="lazy"></figure>
+  <figure><img src="img/more-week-plan.webp" width="900" height="957" alt="오늘 할 운동과 요일별 계획이 보이는 이번 주 플랜 카드" loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>AI 코치에게 「이따 하체 할 건데」처럼 말하면 몸 상태와 통증을 먼저 묻고, 동작마다 오늘 무게, 반복, 세트를 카드로 냅니다. 「오늘 운동에 넣기」를 눌러야 들어갑니다.</li>
+  <li>무게는 화면에 적힌 기준대로 바뀝니다. 첫 세트는 반복 범위 위쪽 끝, 나머지 세트는 아래쪽 끝 이상을 채운 날이 2번 이어지면 한 단계 올립니다.</li>
+  <li>코칭 탭 맨 위 「이번 주 플랜」에서 운동마다 지금 시작, 시간 미루기, 다른 날로 옮기기, 이번 주는 쉬기를 고릅니다. 운동 기록과 설문으로 짠 헬스 루틴은 왜 그렇게 짰는지 함께 보여 줍니다.</li>
+  <li>세트를 완료하면 휴식 타이머가 돌고, 남은 시간이 잠금 화면과 Apple Watch에 보입니다. 지난 기록과 가장 좋았던 기록을 나란히 봅니다.</li>
+  <li>러닝과 걷기는 Apple 건강 앱에서 가져오거나 앱에서 GPS로 기록하고, 경로와 심박 구간, 1km 구간 페이스를 봅니다.</li>
+</ul></div>
+</section>
+<section id="meal" class="with"><h2>식단</h2>
+<p class="lead">사진 한 장이나 음식 이름으로 끼니를 기록합니다.</p>
+<div class="shots">
+  <figure><img src="img/more-meal-portion.webp" width="900" height="1135" alt="식단 사진 분석 결과와 양을 고치는 칩이 있는 앱 화면" loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>식단 사진을 찍으면 AI가 음식과 양, 열량을 어림합니다. 저장하기 전에 고칠 수 있고, 양은 적게, 보통, 많이 중에서 바로 바꿉니다.</li>
+  <li>사진에 안 보이는 재료나 먹은 양은 한 번 묻고, 답하면 합계를 다시 계산합니다. 건너뛸 수 있습니다.</li>
+  <li>탄수화물, 단백질, 지방을 얼마나 채웠는지 보여 주고, 가장 덜 채운 영양을 한 줄로 알려 줍니다.</li>
+  <li>끼니를 다 적은 날이 쌓이면 식단 기록 맨 위 「최근 7일 식단 흐름」에서 단백질, 지방, 열량을 목표와 견주어 보고, 이번 주에 해 볼 것 하나와 바꿔 볼 음식 하나를 알려 줍니다.</li>
+  <li>한 끼만 기록된 날은 앱을 열었을 때 알림 목록에서 그날 기록이 맞는지 묻습니다.</li>
+</ul></div>
+</section>
+<section id="projects" class="with"><h2>코칭 프로젝트와 약속</h2>
+<p class="lead">코칭 탭에서 지금 바꾸고 싶은 것 하나를 골라 4주 동안 진행합니다.</p>
+<div class="shots">
+  <figure><img src="img/more-home-today.webp" width="900" height="1255" alt="홈 맨 위 오늘 할 일 줄" loading="lazy"></figure>
+  <figure><img src="img/more-promise.webp" width="900" height="1034" alt="요일별로 지킨 약속과 놓친 약속, 다시 잡기 버튼이 있는 이번 주 약속 카드" loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>체지방 감량, 근육 지키며 체지방 줄이기, 멋진 몸 만들기, 운동 퍼포먼스 올리기(근력, 러닝), 러닝 습관 만들기, 수면 회복, 야식 원인 찾고 바꾸기 중에서 고릅니다.</li>
+  <li>진행 중에는 홈 맨 위 「오늘 할 일」에 그날 할 운동, 단백질, 눕는 시각이 숫자로 한 줄씩 나오고, 기록이 들어오면 저절로 체크됩니다.</li>
+  <li>점검일에 짧은 질문에 답하면 기록을 보고 계획 변경을 제안합니다. 변경은 직접 받아들여야 적용됩니다.</li>
+  <li>운동할 요일과 시각은 「이번 주 약속」으로 정해 둡니다. 그날 운동을 기록하면 지킨 약속이 되고, 플랜에서 빠진 약속은 「플랜에 다시 넣기」로 되돌립니다.</li>
+  <li>기간이 끝나면 시작과 끝을 견주어 돌아봅니다. 더 가볍게는 「작은 습관 만들기」(저녁 단백질 채우기, 일상 움직임 늘리기, 수면 앞당기기 등)로 시작합니다.</li>
+</ul></div>
+</section>
+<section id="sleep" class="with"><h2>수면과 기상 알람</h2>
+<p class="lead">잠을 기록하고, 정한 시각에 깨우고, 바꿔 볼 행동 하나를 정합니다.</p>
+<div class="shots">
+  <figure><img src="img/more-sleep-body.webp" width="900" height="1341" alt="리포트 탭 수면과 몸의 관계 카드" loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>기록하기 탭 수면에서 어젯밤 잠을 다섯 단계로 답하고, 잔 시각과 일어난 시각을 남깁니다. Apple 건강 앱에 그날 밤 수면이 있으면 시간이 채워집니다.</li>
+  <li>수면 소리 측정은 따로 동의하고 켠 밤에만 돕니다. 코 고는 소리나 숨을 몰아쉬는 소리가 들린 순간의 짧은 소리 조각은 측정한 폰에만 남고, 밤마다의 숫자 요약은 계정에 저장됩니다.</li>
+  <li>수면 회복 프로젝트는 잘 시간 부족, 잠들기 어려움처럼 바꾸고 싶은 것 하나를 고르면 해 볼 행동 하나를 이유와 함께 정합니다. 시각으로 정해지면 「오후 11:15에 눕기」처럼 홈에 나옵니다.</li>
+  <li>기상 알람은 시각과 요일을 골라 둡니다. 알람 권한을 허용하면 무음 모드에서도 울립니다.</li>
+  <li>수면 칸의 카페인 카드는 오늘 마신 양과 몸에 남는 곡선, 잠들 무렵 남을 양을 어림해 보여 줍니다. 식단 사진의 커피와 직접 넣은 잔이 같은 잔인지는 한 번 묻습니다. 마지막 커피를 마신 때에 따라 잠드는 데 걸린 시간은 「내 카페인 분석」에서 봅니다.</li>
+  <li>리포트 탭 「수면과 몸의 관계」는 잔 시간에 따라 다음 날 기록이 어땠는지 칸마다 평균과 날 수로 보여 줍니다.</li>
+</ul></div>
+</section>
+<section id="body" class="with"><h2>체성분과 기록 모아 보기</h2>
+<p class="lead">체성분 검사지는 사진 한 장으로, 체중은 숫자만 적으면 됩니다.</p>
+<div class="shots">
+  <figure><img src="img/more-body.webp" width="900" height="679" alt="체성분 기록의 체중, 골격근량, 체지방률, 기초대사량 값" loading="lazy"></figure>
+  <figure><img src="img/more-recent-week.webp" width="900" height="1106" alt="리포트 탭 최근 7일 흐름 칸" loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>체성분 검사지를 사진이나 PDF로 올리면 골격근, 체지방, 부위별 근육과 지방까지 읽어 저장합니다. 체성분 기기 앱에서 내보낸 CSV 파일로 한꺼번에 넣을 수도 있습니다.</li>
+  <li>리포트 탭에서 최근 7일, 14일, 4주 흐름을 그 전 같은 기간과 나란히 보고, 식단, 체중, 일상 움직임은 기간을 골라 모아 봅니다.</li>
+  <li>알림은 점검일, 계획한 운동 30분 전, 휴식이 끝날 때처럼 할 일이 있을 때 오고, 누르면 그 화면이 열립니다.</li>
+  <li>위젯과 제어 센터에서 식단 기록과 AI 코치를 바로 엽니다.</li>
+  <li>같은 계정으로 쓰는 다른 iPhone이나 iPad에서 넣은 기록은 약 1분 안에 받아 옵니다.</li>
+</ul></div>
+</section>
+<section id="principles"><h2>Arecura가 지키는 것</h2>
+<ul>
+      <li><b>진단하지 않습니다</b>Arecura는 진단, 처방, 치료를 하지 않고, 기록에서 보이는 것과 계획을 말합니다. 몸이 갑자기 아프거나 위급하면 119나 가까운 의료기관에 연락해 주십시오.</li>
+      <li><b>몇 번의 기록인지 함께</b>코칭 카드의 숫자에는 「5일 기록의 평균」처럼 몇 번의 기록에서 나왔는지 함께 적습니다. 기록이 없으면 판단하지 않고 비어 있다고 보여 줍니다.</li>
+      <li><b>숫자는 앱이 직접 계산</b>평균, 추세, 기록 개수는 앱이 직접 계산하고, AI는 그 숫자와 기록으로 설명과 제안을 씁니다. 식단 사진의 음식과 열량은 AI가 추정한 값이라 저장 전에 고칠 수 있습니다.</li>
+      <li><b>바꾸기 전에 확인</b>목표와 계획을 바꾸자는 제안은 AI 코치가 낸&nbsp;것도 직접 눌러야 적용됩니다. 동작별 다음 무게처럼 화면에 기준이 적힌 것은 그 기준에 따라 기록에 맞춰 바뀝니다.</li>
+    </ul>
+</section>
+<section id="privacy"><h2>데이터와 개인정보</h2>
+<p>건강 기록을 다루는 앱이라 무엇을 어디에 두는지가 중요해요. 핵심을 여기에 모았고, 자세한 내용은 개인정보처리방침에 있어요.</p>
+    <ul>
+      <li><b>둘러보는 동안은 저장하지 않아요</b><span>로그인 없이 둘러보는 동안 남긴 기록은 저장되지 않고 서버로도 가지 않아요.</span></li>
+      <li><b>로그인하면 기기와 계정에</b><span>계정에 함께 저장되는 기록은 기기를 바꿔도 이어지고, 밤 소리 기록처럼 iPhone에만 있는 기록은 기기를 바꾸면 사라져요.</span></li>
+      <li><b>AI 기능은 Arecura 서버를 거쳐서</b><span>AI 기능에 필요한 내용이 Arecura 서버를 거쳐 Anthropic의 AI 모델로 가요. 분석이 실패해도 다른 회사로 보내지 않아요.</span></li>
+      <li><b>AI 결과는 25분 안에 지워요</b><span>연결이 잠깐 끊겨도 다시 받을 수 있게 서버에 잠시 두고, 만든 때부터 25분 안에 지워요. 잠시 두는 것은 결과뿐이고, 보낸 사진과 질문 원문은 넣지 않아요.</span></li>
+      <li><b>광고에 쓰지 않아요</b><span>광고 식별자를 수집하지 않고, 건강 데이터를 광고, 판매, 보험이나 고용 결정에 쓰지 않아요.</span></li>
+      <li><b>건강 앱은 읽기만</b><span>iPhone 앱은 Apple 건강 앱 데이터를 읽기만 해요.</span></li>
+      <li><b>오류 기록은 켠 경우에만</b><span>설정에서 ‘오류 기록 보내기’를 켠 경우에만, 앱이 비정상으로 끝나거나 멈췄을 때 고치는 데 쓰는 오류 기록이 서버로 가요. 기본은 꺼져 있어요.</span></li>
+      <li><b>계정은 앱에서 직접 지워요</b><span>설정의 계정 메뉴에서 지울 수 있어요. 이미 AI 모델로 보낸 내용은 Arecura가 지울 수 없고 Anthropic 정책에 따라 처리돼요.</span></li>
+    </ul>
+    <details>
+    <summary>자세히 보기</summary>
+    <ul>
+      <li><b>둘러보는 동안은 저장하지 않아요</b><span>로그인 없이 둘러보는 동안 남긴 기록은 저장되지 않고 서버로도 가지 않아요. 기록을 저장하거나 AI 기능, 음식 검색, 기상 알람, 밤 소리 측정을 쓰려면 로그인해야 해요.</span></li>
+      <li><b>로그인하면 기기와 계정에</b><span>기록은 먼저 기기에 저장되고, 식단, 운동, 체중처럼 계정에 함께 저장되는 기록은 기기를 바꿔도 이어져요. 기기 안의 기록은 iCloud 기기 백업에 넣지 않아서, 밤 소리 기록처럼 iPhone에만 있는 기록은 기기를 바꾸면 사라져요. 식단 사진도 계정에 함께 올라가고, 다른 사람에게 공개되지 않는 비공개 저장소에 보관돼요. AI 코치 대화에 붙인 사진은 이 iPhone에만 두고 보낸 날부터 30일이 지나면 지워요. 기기를 바꾸면 옮겨지지 않아요.</span></li>
+      <li><b>AI 기능은 Arecura 서버를 거쳐서</b><span>AI 기능을 쓸 때, 그리고 코칭 탭의 러닝 제안이나 플랜처럼 앱이 AI로 제안을 만들 때 필요한 내용이 Arecura 서버를 거쳐 Anthropic의 AI 모델로 가요. 고른 사진, 대화 내용, 음식별 양과 열량이나 동작별 무게와 횟수 같은 세부 기록, 일정 제목이나 메모처럼 직접 적은 글이 들어갈 수 있어요. AI를 부르는 열쇠는 앱이 아니라 서버에만 둬요.</span></li>
+      <li><b>AI 결과는 25분 안에 지워요</b><span>AI 기능의 결과는 연결이 잠깐 끊겨도 같은 요청으로 다시 받을 수 있게 Arecura 서버에 잠시 두고, 만든 때부터 25분 안에 자동으로 지워요. 잠시 두는 것은 앱에 보낸 결과뿐이고, 보낸 사진과 질문 원문은 이 보관에 넣지 않아요.</span></li>
+      <li><b>광고에 쓰지 않아요</b><span>광고 식별자를 수집하지 않고, 건강 데이터를 광고, 판매, 보험이나 고용 결정에 쓰지 않아요.</span></li>
+      <li><b>건강 앱은 읽기만</b><span>iPhone 앱은 Apple 건강 앱 데이터를 읽기만 해요. Apple Watch 앱은 처음 열 때 운동 권한을 묻고, 처음 실행할 때의 동의 화면이나 설정의 ‘동의와 권한’에서 손목 센서 수집에 동의한 경우에만 운동을 기록하는 동안 손목 센서를 모으려고 워치에서 운동 세션을 잠깐 열어요. 그 운동 기록은 건강 앱에 저장하지 않아요.</span></li>
+      <li><b>오류 기록은 켠 경우에만</b><span>오류 기록 보내기는 기본으로 꺼져 있어요. 로그인한 뒤 설정의 ‘동의와 권한’에서 ‘오류 기록 보내기’를 켠 경우에만, 앱이 비정상으로 끝나거나 화면이 멈췄을 때 고치는 데 쓰는 오류 기록(화면 종류, 시각, 기기와 시스템 정보)이 계정과 함께 서버로 가요. 켜면 그 전에 이 iPhone에 남아 있던 최근 기록도 함께 가고, 같은 곳에서 언제든 끌 수 있어요.</span></li>
+      <li><b>계정은 앱에서 직접 지워요</b><span>설정의 계정 메뉴에서 계정을 지울 수 있어요. 다만 이미 AI 모델로 보낸 내용은 Arecura가 지울 수 없고 Anthropic 정책에 따라 처리돼요(모델 학습에 쓰지 않고 30일 안에 자동으로 지워요. 이용 정책 위반 확인이나 법적 의무가 있으면 더 오래 남을 수 있어요).</span></li>
+    </ul>
+    </details>
+    <a href="privacy.html">개인정보처리방침 전문 보기</a>
+</section>
+<section id="status"><h2>지금 어디까지</h2>
+<p>지금은 TestFlight 베타로 함께 써 보는 분들과 앱을 다듬고 있습니다. 베타 동안은 모든 기능이 무료입니다.</p>
+    <h3>지금 쓸 수 있는 것</h3>
+    <ul>
+      <li>4주 코칭 프로젝트와 작은 습관, 이번 주 플랜과 약속</li>
+      <li>식단, 운동, 러닝, 수면, 체중과 체성분 기록</li>
+      <li>AI 코치의 기록 찾기, 끼니 기록, 운동 플랜 카드, 오늘 운동 준비</li>
+      <li>기상 알람, 위젯, Apple Watch, iPad</li>
+    </ul>
+    <h3>베타에서 확인 중인 것</h3>
+    <ul>
+      <li>화면으로 데려가기와 하루 한 번 먼저 꺼내는 흐름</li>
+      <li>웹에서 찾아 출처를 붙인 답</li>
+      <li>다른 기기에서 넣은 기록을 약 1분 안에 받기</li>
+      <li>iPad의 아래 탭 막대 배치</li>
+      <li>식단 기록 맨 위 「최근 7일 식단 흐름」</li>
+    </ul>
+    <h3>계획 중인 것</h3>
+    <ul>
+      <li>App Store 출시</li>
+      <li>목소리로 AI 코치에게 부탁하기(시기는 정하지 않았습니다)</li>
+      <li>안드로이드 앱(iPhone 다음)</li>
+    </ul>
+</section>
+  </article>
+</div>
+<footer><span>© 2026 Arecura</span><a href="./">처음으로</a><a href="./#join">베타 신청</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a><a href="support.html">문의하기</a><a href="mailto:founder@arecura.net">founder@arecura.net</a></footer>
+</body></html>
