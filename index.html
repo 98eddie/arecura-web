@@ -113,17 +113,17 @@
       <button class="cta" id="join-link" type="button" aria-controls="beta-signup" aria-expanded="false">베타 신청</button>
     <!-- Keep data-open="false" until both privacy publications and server setup are approved. -->
     <form id="beta-signup" class="card beta-form" data-open="true" data-endpoint="https://nzmgjgmmlydpqbitjayo.supabase.co/functions/v1/beta-signup">
-      <div class="beta-extra" aria-hidden="true" inert><label for="beta-extra">이 칸은 비워 두세요</label><input id="beta-extra" name="beta_extra" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="beta-extra" aria-hidden="true" inert><label for="beta-extra">이 칸은 비워 두십시오</label><input id="beta-extra" name="beta_extra" type="text" tabindex="-1" autocomplete="off"></div>
       <label for="beta-email">이메일</label>
       <input id="beta-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required>
       <label for="beta-nickname">닉네임 (선택)</label>
       <input id="beta-nickname" name="nickname" type="text" autocomplete="nickname" maxlength="80">
-      <label class="beta-consent" for="beta-consent"><input id="beta-consent" type="checkbox" required><span>이메일과 입력한 닉네임을 TestFlight 초대에 쓰고 Apple에 전달하는 데 동의해요.</span></label>
-      <p class="card-note">신청 정보는 90일 후 정기 삭제해요. 횟수 제한에 쓰는 IP와 이메일 해시는 48시간 후 정기 삭제해요. 철회는 founder@arecura.net으로 알려 주세요.</p>
+      <label class="beta-consent" for="beta-consent"><input id="beta-consent" type="checkbox" required><span>이메일과 입력한 닉네임을 TestFlight 초대에 쓰고 Apple에 전달하는 데 동의합니다.</span></label>
+      <p class="card-note">신청 정보는 90일 후 정기 삭제합니다. 횟수 제한에 쓰는 IP와 이메일 해시는 48시간 후 정기 삭제합니다. 철회는 founder@arecura.net으로 알려 주십시오.</p>
       <a href="privacy.html#beta-signup" class="card-note">개인정보처리방침</a>
       <button class="btn-large" type="submit" disabled>신청하기</button>
       <p id="beta-status" role="status" aria-live="polite" aria-atomic="true" class="card-note"></p>
-      <noscript><p>메일로 신청해 주세요. founder@arecura.net</p></noscript>
+      <noscript><p>메일로 신청해 주십시오. founder@arecura.net</p></noscript>
     </form>
     </div>
   </div>
@@ -162,14 +162,14 @@
   const status = document.getElementById('beta-status');
   const button = form.querySelector('button[type="submit"]');
   const open = form.dataset.open === 'true';
-  const failure = '잠시 뒤 다시 시도해 주세요';
+  const failure = '잠시 뒤 다시 시도해 주십시오';
   // Refusals the server names. Same sentences as supabase/functions/beta-signup/index.ts (its test reads this page).
   const refusals = {
-    full: '오늘 신청이 많아요. 내일 다시 시도해 주세요',
-    network_busy: '같은 네트워크에서 신청이 많아요. 잠시 뒤 다시 하거나 모바일 데이터로 신청해 주세요',
-    email_busy: '이 이메일로 오늘 여러 번 신청했어요. 내일 다시 시도해 주세요',
-    contact: '신청 결과를 확인하지 못했어요. founder@arecura.net으로 알려 주세요',
-    processing: '신청을 처리하고 있어요. 잠시 뒤 메일함을 확인해 주세요',
+    full: '오늘 신청이 많습니다. 내일 다시 시도해 주십시오',
+    network_busy: '같은 네트워크에서 신청이 많습니다. 잠시 뒤 다시 하거나 모바일 데이터로 신청해 주십시오',
+    email_busy: '이 이메일로 오늘 여러 번 신청했습니다. 내일 다시 시도해 주십시오',
+    contact: '신청 결과를 확인하지 못했습니다. founder@arecura.net으로 알려 주십시오',
+    processing: '신청을 처리하고 있습니다. 잠시 뒤 메일함을 확인해 주십시오',
   };
   // The address in a sentence becomes a link people can tap.
   const address = 'founder@arecura.net';
@@ -202,7 +202,7 @@
   if (open) {
     form.addEventListener('focusin', () => { loadTicket().catch(() => {}); });
   } else {
-    status.textContent = '신청 준비 중이에요. 지금은 메일로 문의해 주세요.';
+    status.textContent = '신청 준비 중입니다. 지금은 메일로 문의해 주십시오.';
   }
   form.addEventListener('submit', async event => {
     event.preventDefault();
@@ -225,7 +225,7 @@
       if (Object.prototype.hasOwnProperty.call(refusals, result.status)) {
         show(refusals[result.status]);
       } else if (response.ok && ['invited', 'already'].includes(result.status)) {
-        status.textContent = result.status === 'already' ? '이미 신청했어요. 메일함에서 Apple 초대를 확인해 주세요' : '메일함에서 Apple 초대를 확인해 주세요';
+        status.textContent = result.status === 'already' ? '이미 신청했습니다. 메일함에서 Apple 초대를 확인해 주십시오' : '메일함에서 Apple 초대를 확인해 주십시오';
         complete = true; email.readOnly = true; nickname.readOnly = true; consent.disabled = true;
       } else {
         throw new Error('signup');
