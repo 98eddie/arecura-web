@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Arecura Works</title>
+<meta name="description" content="Explore AI coaching, workout plans, meal logging, sleep and body composition. See how Arecura handles your data.">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://arecura.net/en/more.html">
+<link rel="alternate" hreflang="ko" href="https://arecura.net/more.html">
+<link rel="alternate" hreflang="en" href="https://arecura.net/en/more.html">
+<link rel="alternate" hreflang="x-default" href="https://arecura.net/more.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arecura">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:title" content="How Arecura Works">
+<meta property="og:description" content="Explore AI coaching, workout plans, meal logging, sleep and body composition. See how Arecura handles your data.">
+<meta property="og:url" content="https://arecura.net/en/more.html">
+<meta property="og:image" content="https://arecura.net/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arecura logo and a sample screen in Korean showing sleep, a bench press workout, a protein goal and bedtime.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="/favicon.ico?v=arecura-20261008">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=arecura-20261008">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=arecura-20261008">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{--ink:#000;--muted:#707075;--line:rgba(60,60,67,.2);--blue:#3A639C;
+    --font:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--font);color:var(--ink);background:#fff;word-break:keep-all;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.6;padding:clamp(22px,4.6vw,60px)}
+  a{color:inherit;text-underline-offset:4px;text-decoration-thickness:.5px}
+  header img{height:19px;width:auto;display:block}
+  .page{display:grid;grid-template-columns:1fr;gap:40px;padding-top:clamp(40px,8vh,88px)}
+  h1{font-size:clamp(19px,2.1vw,23px);font-weight:700;letter-spacing:-.01em}
+  .toc{list-style:none;margin-top:16px;font-size:15px;columns:2;column-gap:24px;padding-left:0}
+  .toc li{padding:4px 0;break-inside:avoid}
+  .toc a{text-decoration:none;color:var(--muted)} .toc a:hover{color:var(--ink)}
+  article{max-width:38em}
+  section{padding:40px 0;border-top:.5px solid var(--line);scroll-margin-top:24px}
+  section:first-child{border-top:0;padding-top:0}
+  h2{font-size:22px;font-weight:700;letter-spacing:-.012em;line-height:1.3}
+  h3{font-size:17px;font-weight:600;margin-top:24px}
+  p{margin-top:10px} section>p,.txt>p{color:#1c1c1e}
+  ul,ol{margin-top:10px;padding-left:1.15em} li{margin-top:6px}
+  b,strong{font-weight:600}
+  li>b:first-child,li>strong:first-child{display:block}
+  .shots{margin-top:22px;display:flex;flex-direction:column;gap:22px}
+  figure{width:100%;max-width:300px}
+  figure img{display:block;width:100%;height:auto;border:.5px solid var(--line);border-radius:18px}
+  figcaption{margin-top:8px;font-size:13px;line-height:1.5;color:var(--muted)}
+  @media (min-width:960px){
+    .page{grid-template-columns:220px minmax(0,1fr);gap:72px}
+    aside{position:sticky;top:32px;align-self:start} .toc{columns:1}
+  }
+  @media (min-width:1240px){
+    article{max-width:calc(38em + 356px)}
+    section.with{display:grid;grid-template-columns:minmax(0,38em) 300px;grid-template-rows:auto auto auto 1fr;column-gap:56px}
+    section.with>h2{grid-column:1;grid-row:1}
+    section.with>p.lead{grid-column:1;grid-row:2}
+    section.with>.txt{grid-column:1;grid-row:3}
+    section.with>.shots{grid-column:2;grid-row:1 / span 4;margin-top:4px}
+    section:not(.with)>*{max-width:38em}
+  }
+  details{margin-top:16px} summary{cursor:pointer;font-weight:600}
+  details[open] summary{margin-bottom:4px}
+  footer{margin-top:56px;padding-top:20px;border-top:.5px solid var(--line);font-size:14px;display:flex;gap:8px 24px;flex-wrap:wrap}
+  header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px 8px}
+  .languages{display:flex;gap:4px;margin-left:auto;margin-block:-12.5px;font:500 14px/1.3 var(--font)}
+  .languages a{display:flex;align-items:center;justify-content:center;position:relative;min-width:44px;min-height:44px;padding:0 10px;color:var(--ink);text-decoration:none;border-radius:12px}
+  .languages a[aria-current]{font-weight:600}
+  .languages a[aria-current]::before{content:"";position:absolute;inset:5px 0;border:1px solid var(--blue);border-radius:12px}
+  .languages a:hover{text-decoration:underline;text-underline-offset:3px}
+  .languages a:focus-visible{outline:3px solid var(--blue);outline-offset:1px}
+</style></head><body>
+<header><a href="./" aria-label="Arecura home"><img src="/assets/logo.png" width="1296" height="248" alt="Arecura"></a>
+  <nav class="languages" aria-label="Language">
+    <a lang="ko" hreflang="ko" href="/more.html">한국어</a>
+    <a lang="en" hreflang="en" href="/en/more.html" aria-current="page">English</a>
+  </nav>
+</header>
+<div class="page">
+  <aside><h1>How Arecura works</h1><ul class="toc" aria-label="Contents"><li><a href="#ai">AI coach</a></li><li><a href="#workout">Workouts</a></li><li><a href="#meal">Meals</a></li><li><a href="#projects">Projects and plans</a></li><li><a href="#sleep">Sleep and alarms</a></li><li><a href="#body">Body composition</a></li><li><a href="#principles">Our approach</a></li><li><a href="#privacy">Data and privacy</a></li><li><a href="#status">Beta and roadmap</a></li></ul></aside>
+  <article>
+<section id="ai" class="with"><h2>AI coach</h2>
+<p class="lead">Your coach can look up your records and prepare a card for you to review. Tap the card to change a meal, workout or training schedule. The coach remembers details you share, like foods you can’t eat. You can undo that right away.</p>
+<div class="shots">
+  <figure><img src="/img/more-ai-coach-b.webp" width="900" height="1473" alt="Sample chat in Korean. The coach previews a plan with gym sessions on Thursday and Saturday, indoor runs on Wednesday and Friday, and an 8:30 p.m. start." loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>Ask about meals, workouts, weight, body composition, sleep or runs. Your coach can add a trend line or a chart of sets by muscle group.</li>
+  <li>Send a meal photo to log it. Ask for a week of training to see strength sessions and runs on one card.</li>
+  <li>Ask where to scan a body composition report. Tap “Show me” and the coach opens the right screen and gets you started. You make the final tap to save or delete.</li>
+  <li>During a coaching project, your coach checks in once a day with a pattern from your logs and one thing you could try.</li>
+  <li>With Plus, the coach can search the web and name the source behind an answer. You can attach up to five photos at a time, as well as PDFs.</li>
+  <li>Open your profile to see what you can ask Arecura to do.</li>
+</ul></div>
+</section>
+<section id="workout" class="with"><h2>Workouts</h2>
+<p class="lead">Plan today’s exercises and weights from your training history. Track each set and rest period.</p>
+<div class="shots">
+  <figure><img src="/img/more-pre-workout.webp" width="900" height="1207" alt="A workout preview with the previous session and today’s suggested weights, reps and sets." loading="lazy"></figure>
+  <figure><img src="/img/more-week-plan.webp" width="900" height="957" alt="The weekly plan showing today’s workout and the schedule by day." loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>Tell your coach it’s leg day. It asks how you feel and whether anything hurts, then suggests weights, reps and sets for each exercise. Tap to add them to today’s workout.</li>
+  <li>The app shows how to move up in weight. Reach the top of your rep range on the first set and at least the bottom on every other set. Do that two sessions in a row and the weight goes up one step.</li>
+  <li>At the top of the Coaching tab, start a workout, push it back, move it to another day or skip it this week. See why a gym routine fits your training history and questionnaire answers.</li>
+  <li>Finish a set to start the rest timer. See the time left on iPhone and Apple Watch, and compare your last effort with your best.</li>
+  <li>Import runs and walks from Apple Health or record them with GPS in Arecura. Review your route, heart rate zones and pace for each kilometer.</li>
+</ul></div>
+</section>
+<section id="meal" class="with"><h2>Meals</h2>
+<p class="lead">Log a meal with a photo or a food name.</p>
+<div class="shots">
+  <figure><img src="/img/more-meal-portion.webp" width="900" height="1135" alt="A meal photo with estimated portions and buttons to adjust the amounts." loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>AI estimates foods and portions from photos. Calorie counts are estimates or come from your logs or Korea’s Ministry of Food and Drug Safety. Choose a small, regular or large portion and edit the details before saving.</li>
+  <li>You may get one question about ingredients the camera missed or how much you ate. Answer to update the totals, or skip it.</li>
+  <li>See how close you are to your carbohydrate, protein and fat targets and which one has the most left to go.</li>
+  <li>Once you’ve logged enough full days, the seven-day view compares protein, fat and calories with your goals. It suggests one thing to try this week and one food to swap.</li>
+  <li>If a day has only one meal, look in your notifications the next time you open the app. Arecura will ask if the log is complete.</li>
+</ul></div>
+</section>
+<section id="projects" class="with"><h2>Coaching projects and plans</h2>
+<p class="lead">Choose one thing to work on for four weeks in the Coaching tab.</p>
+<div class="shots">
+  <figure><img src="/img/more-home-today.webp" width="900" height="1255" alt="Today’s workout, protein target and bedtime at the top of Home." loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>Work on losing fat, keeping muscle as you lose fat, changing your physique, building strength or improving your running. You can also build a running habit, work on sleep or explore what leads to late-night snacks.</li>
+  <li>Home shows today’s workout, protein target and bedtime. Your logs automatically check off exercise and protein as you go.</li>
+  <li>On check-in days, answer a few short questions. Arecura suggests changes based on your records. You decide whether to apply them.</li>
+  <li>Set a day and time for each workout in your weekly plan. You’ll get a reminder 30 minutes before it starts. Reschedule for later that day or choose another day.</li>
+  <li>At the end, compare where you started with where you are now. Prefer a smaller step? Try a habit like getting enough protein at dinner, moving more or going to bed earlier.</li>
+</ul></div>
+</section>
+<section id="sleep" class="with"><h2>Sleep and alarms</h2>
+<p class="lead">Track your sleep, set a wake-up alarm and choose one habit to try.</p>
+<div class="shots">
+  <figure><img src="/img/more-sleep-body.webp" width="900" height="1341" alt="A sleep report comparing next-day records by hours of sleep." loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>Rate last night’s sleep on a five-point scale. Add when you fell asleep and woke up. If Apple Health has that night’s sleep data, Arecura fills in the times.</li>
+  <li>Sleep sound tracking requires separate consent and runs only on nights you turn it on. Short clips of sounds like snoring or heavy breathing stay on the iPhone that recorded them. Your account stores a numerical summary for each night.</li>
+  <li>In a sleep project, choose what you’d like to change, such as having too little time for sleep or trouble falling asleep. See one action and why it may help. If there’s a time, it appears on Home, like “Go to bed at 11:15 p.m.”</li>
+  <li>Pick a time and the days you want to wake up. With alarm permission, the alarm sounds even in Silent mode.</li>
+  <li>The caffeine card estimates your intake, how it changes over time and how much may remain at bedtime. If a coffee appears in a photo and a manual entry, the app asks if it’s the same cup. Compare the time of your last coffee with how long it took to fall asleep.</li>
+  <li>In Reports, compare the next day’s logs by how long you slept. Each group shows an average and the number of days behind it.</li>
+</ul></div>
+</section>
+<section id="body" class="with"><h2>Body composition and reports</h2>
+<p class="lead">Take a photo of a body composition report or enter your weight on its own.</p>
+<div class="shots">
+  <figure><img src="/img/more-body.webp" width="900" height="679" alt="Weight, skeletal muscle mass, body fat percentage and basal metabolic rate in a sample report." loading="lazy"></figure>
+  <figure><img src="/img/more-recent-week.webp" width="900" height="1106" alt="Seven days of trends in the Reports tab." loading="lazy"></figure>
+</div>
+<div class="txt"><ul>
+  <li>Import a photo or PDF to record skeletal muscle, body fat and muscle and fat by body region. You can also import multiple entries from a CSV exported by your body composition device’s app.</li>
+  <li>Compare the last 7 days, 14 days or 4 weeks with the previous period of the same length. Choose your own dates for meals, weight and daily movement.</li>
+  <li>Get reminders on check-in days, 30 minutes before scheduled workouts and when rest ends. Tap a notification to open the relevant screen.</li>
+  <li>Open meal logging or your AI coach from a widget or Control Center.</li>
+  <li>Entries from another iPhone or iPad on the same account usually arrive within about a minute.</li>
+</ul></div>
+</section>
+<section id="principles"><h2>Our approach</h2>
+<ul>
+  <li><b>Wellness guidance</b>Arecura helps you plan around your records. It does not diagnose, prescribe or treat medical conditions. If you suddenly feel ill or have an emergency, call 119 in Korea or contact a nearby medical facility.</li>
+  <li><b>See what’s behind a number</b>Coaching cards show how many entries a figure comes from, such as an average over five days. If there’s no data, you’ll see that the record is empty.</li>
+  <li><b>Calculations in the app</b>Arecura calculates averages, trends and counts. AI uses those numbers and your logs to explain what it sees and suggest next steps. You can edit food and portion estimates from photos before saving.</li>
+  <li><b>You confirm changes</b>Tap to accept suggested changes to your goals and plans, including those from your coach. Values such as your next training weight adjust automatically according to the rule shown on screen.</li>
+</ul>
+</section>
+<section id="privacy"><h2>Data and privacy</h2>
+<p>Here’s where your records go and what stays on your device.</p>
+    <ul>
+      <li><b>Guest mode</b><span>While you browse without signing in, your entries are neither saved nor sent to the server.</span></li>
+      <li><b>On your device and in your account</b><span>Records saved to your account follow you to a new device. Data stored only on your iPhone, such as sleep sound clips, stays behind.</span></li>
+      <li><b>How AI works</b><span>Arecura routes the information needed for AI features through its servers to Anthropic’s models. If analysis fails, the request is never sent to another provider. Arecura uses OpenAI only to transcribe speech and only with your consent. The audio is not stored.</span></li>
+      <li><b>Temporary results</b><span>Arecura keeps results on its servers briefly so you can retrieve them after a dropped connection. They’re deleted within 25 minutes of creation. This temporary storage excludes the photos and original questions you send.</span></li>
+      <li><b>No advertising</b><span>Arecura does not collect advertising IDs or use your health data for advertising, sales, insurance or employment decisions.</span></li>
+      <li><b>Apple Health</b><span>The iPhone app only reads Apple Health data.</span></li>
+      <li><b>Optional error reports</b><span>Error reporting is off by default. If you turn it on in Settings, Arecura sends reports to the server to help fix crashes and freezes.</span></li>
+      <li><b>Account deletion</b><span>You can delete your account in Settings. Arecura can’t delete content already sent to an AI model. Anthropic handles it under its own policy.</span></li>
+    </ul>
+    <details>
+    <summary>More about your data</summary>
+    <ul>
+      <li><b>Guest mode</b><span>While you browse without signing in, your entries are neither saved nor sent to the server. Sign in to save entries, use AI features, search for food, set wake-up alarms or track sleep sounds.</span></li>
+      <li><b>On your device and in your account</b><span>Records are saved on your device first. Meals, workouts and weight logs also sync to your account so you can access them on a new device. Local records are excluded from iCloud device backups. Data kept only on your iPhone, such as sleep sound clips, won’t transfer. Meal photos are uploaded to your account and stored privately. Photos and PDFs you attach to a coach chat while signed in are also stored privately so you can view them on another device. Local copies of chat attachments are deleted 30 days after you send them. Copies in private storage are deleted when you delete the conversation or your account.</span></li>
+      <li><b>How AI works</b><span>When you use an AI feature or Arecura prepares an AI suggestion, such as a running plan in Coaching, the necessary information goes through Arecura’s servers to Anthropic’s models. It may include selected photos, conversations, food portions and calories, exercise weights and reps, schedule titles and notes you write. Arecura uses OpenAI only to transcribe speech and only with your consent. The audio is not stored. Only the server holds the API keys.</span></li>
+      <li><b>Temporary results</b><span>Arecura temporarily stores the result sent to the app so the same request can retrieve it if your connection drops. The server automatically deletes the result within 25 minutes of creation. This temporary storage excludes your photos and the original text of your questions.</span></li>
+      <li><b>No advertising</b><span>Arecura does not collect advertising IDs or use your health data for advertising, sales, insurance or employment decisions.</span></li>
+      <li><b>Apple Health</b><span>The iPhone app only reads Apple Health data. The Apple Watch app asks for workout permission when you first open it. If you consent to wrist sensor collection during setup or under Consent and Permissions in Settings, the watch briefly opens a workout session to collect sensor data while you log a workout. It does not save that session to Apple Health.</span></li>
+      <li><b>Optional error reports</b><span>Error reporting is off by default. After signing in, you can turn it on under Consent and Permissions in Settings. To help fix crashes and freezes, the server receives reports linked to your account, including the screen type, time, device and system information. Turning it on also sends recent reports already on this iPhone. Turn it off anytime in the same place.</span></li>
+      <li><b>Account deletion</b><span>Delete your account in the Account section of Settings. Arecura can’t delete content already sent to an AI model. Under Anthropic’s policy, that content is not used for model training and is automatically deleted within 30 days. It may be kept longer to investigate usage policy violations or meet legal obligations.</span></li>
+    </ul>
+    </details>
+    <a href="/privacy.html">Read the full Privacy Policy (Korean)</a>
+</section>
+<section id="status"><h2>Beta and roadmap</h2>
+<p>We’re refining Arecura with TestFlight users. All features are free during the beta. The app is currently in Korean.</p>
+    <h3>Available now</h3>
+    <ul>
+      <li>Four-week coaching projects, small habits and weekly plans</li>
+      <li>Meal, workout, run, sleep, weight and body composition logs</li>
+      <li>Coach chat for finding records, logging meals, planning workouts and getting ready for today’s training</li>
+      <li>Wake-up alarms, widgets, Apple Watch and iPad support</li>
+    </ul>
+    <h3>What we’re testing</h3>
+    <ul>
+      <li>Guided navigation and daily check-ins about trends in your logs</li>
+      <li>Answers with sources from web searches</li>
+      <li>Syncing entries across devices in about a minute</li>
+      <li>The bottom tab bar on iPad</li>
+      <li>Seven-day trends at the top of your meal log</li>
+    </ul>
+    <h3>What’s planned</h3>
+    <ul>
+      <li>An App Store release</li>
+      <li>Voice requests for the AI coach, with no date set yet</li>
+      <li>An Android app after the iPhone release</li>
+    </ul>
+</section>
+  </article>
+</div>
+<footer><span>© 2026 Arecura</span><a href="./">Home</a><a href="./#join">Join the beta</a><a href="/privacy.html">Privacy Policy (Korean)</a><a href="/terms.html">Terms of Use (Korean)</a><a href="support.html">Support</a><a href="mailto:founder@arecura.net">founder@arecura.net</a></footer>
+</body></html>
